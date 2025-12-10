@@ -1,0 +1,15 @@
+# GitLab Configuration
+gitlab_token    = "glpat-xxxxxxxxxxxxxxxxxxxx"
+gitlab_base_url = "https://gitlab.com/api/v4/"  # Change to your GitLab instance URL
+gitlab_insecure = false                          # Set to true if using self-signed certificates
+
+# For migrating from a GitLab GROUP, set gitlab_group_id:
+gitlab_group_id = "12345"                        # Your GitLab group ID or path
+
+# For migrating from a PERSONAL NAMESPACE, set gitlab_user_id instead:
+# gitlab_user_id = "67890"                       # Your GitLab user ID
+# gitlab_group_id = ""                           # Leave group_id empty when using user_id
+
+# Gitea Configuration
+gitea_username    = "your-gitea-username"
+gitea_mirror_token = "your-gitea-token-here"
